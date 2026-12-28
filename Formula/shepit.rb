@@ -3,8 +3,8 @@
 class Shepit < Formula
   desc "Menu-bar call recorder: records, transcribes on the Mac and writes a summary"
   homepage "https://github.com/best-username/shepit"
-  url "https://github.com/best-username/shepit/archive/refs/tags/v0.6.tar.gz"
-  sha256 "61416617eec499b32ca54a43ffd42f67e077f12bc39e945263de0c6a7c7b16ae"
+  url "https://github.com/best-username/shepit/archive/refs/tags/v0.7.tar.gz"
+  sha256 "136992abe35f1403c47c545fd7a3abf031dba6fb0ae09905049e7b7de9cef905"
   license "MIT"
   head "https://github.com/best-username/shepit.git", branch: "main"
 
@@ -66,8 +66,8 @@ class Shepit < Formula
       Then allow the microphone and system audio:
         call --test
 
-      Upgrade with `brew upgrade shepit`: Shepit switches to the new version when it next starts
-      (never during a recording). Uninstalling keeps your calls (~/Calls), the models
+      Upgrade with `brew upgrade best-username/tap/shepit`: Shepit switches to the new version
+      when it next starts (never during a recording). Uninstalling keeps your calls (~/Calls), the models
       (~/Library/Application Support/Shepit) and the settings; to remove the app as well,
       quit Shepit and move ~/Applications/Shepit.app to the Trash.
     EOS
